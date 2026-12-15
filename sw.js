@@ -1,6 +1,6 @@
 // Deck the Tree service worker: keeps the game playable offline.
 // Change VERSION with every release so tablets drop the old copy.
-const VERSION = 'v0.3.1';
+const VERSION = 'v0.3.2';
 const CACHE = 'deck-the-tree-' + VERSION;
 const CORE = [
   './',

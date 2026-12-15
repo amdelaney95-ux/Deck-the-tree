@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.3.2 Recorded voice
+- Recorded voice lines (227 of them) replace the tablet's text-to-speech. They are carried inside the game page, so the installed app speaks offline too.
+- Spoken lines that used a child's name now use general wording ("Hi there!", "Pass the tablet to the next player!"); names still show on screen.
+- A speaker button on the profiles screen repeats the greeting.
+- Turning Voice off in the Grown-ups panel stops a line mid-sentence.
+
 ## v0.3.1 Installable web app
 - Hosted on GitHub Pages at https://amdelaney95-ux.github.io/Deck-the-tree/ and installable on the tablet ("Install app" or "Add to Home screen" in Chrome).
 - Opens full screen in landscape with its own tree icon.
