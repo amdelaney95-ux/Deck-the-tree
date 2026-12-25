@@ -2,7 +2,6 @@
   "name": "Deck the Tree",
   "short_name": "Deck the Tree",
   "description": "A Christmas patterns game for young children: decorate a tree by finishing patterns.",
-  "id": "./",
   "start_url": "./",
   "scope": "./",
   "display": "fullscreen",

@@ -1,11 +1,11 @@
 // Deck the Tree service worker: keeps the game playable offline.
 // Change VERSION with every release so tablets drop the old copy.
 const VERSION = 'v0.3.2';
-const CACHE = 'deck-the-tree-' + VERSION;
+const CACHE = 'deck-the-tree-' + VERSION + '-identity-1';
 const CORE = [
   './',
   './index.html',
-  './manifest.webmanifest',
+  new Request(new URL('./manifest.webmanifest', self.registration.scope), { cache: 'reload' }),
   './icons/icon-192.png',
   './icons/icon-512.png',
   './icons/maskable-512.png',
@@ -51,7 +51,7 @@ self.addEventListener('fetch', event => {
   }
 
   event.respondWith(
-    caches.match(req).then(hit => hit || fetch(req).then(res => {
+    caches.match(req, { cacheName: CACHE }).then(hit => hit || fetch(req).then(res => {
       if (res.ok) { const copy = res.clone(); caches.open(CACHE).then(cache => cache.put(req, copy)); }
       return res;
     }))
